@@ -4,6 +4,7 @@ A real-time auction platform where users can list items for sale, browse auction
 
 ## Tech Stack
 
+
 - **Backend:** Laravel 12, PHP 8.4, SQLite, Laravel Sanctum (API auth), Filament v3 (admin panel)
 - **Frontend:** Vue 3 (Composition API), Vue Router, Axios, Tailwind CSS v4, Vite
 - **Infrastructure:** Docker Compose (PHP dev server + Node dev server)
